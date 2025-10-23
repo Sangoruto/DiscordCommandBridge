@@ -1,0 +1,5 @@
+name: DiscordCommandBridge
+version: 1.0
+main: fr.chillbot.discordbridge.DiscordCommandBridge
+api-version: 1.16
+depend: [DiscordSRV]
